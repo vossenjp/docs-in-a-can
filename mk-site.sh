@@ -4,7 +4,8 @@
 # FIXME / To-DO:
 # Sanity checking
 
-HUGO_THEME_DIR='hugo-theme-relearn'
+HUGO_CODE_DIR='code'
+HUGO_THEME_DIR="$HUGO_CODE_DIR/themes/hugo-theme-relearn"
 SITE_DIR='site'
 #HUGO_VERSION='0.145.0' because https://github.com/alex-shpak/hugo-book/issues/708
 #HUGO_VERSION='0.147.4' 2025-05-21 base
@@ -58,7 +59,7 @@ fi
 
 # Actually do something here?
 echo -e "\nTo run the dev server:"
-echo "    cd $HUGO_THEME_DIR"
+echo "    cd $HUGO_CODE_DIR"
 echo "    # If wonky, first run: rm -rf public resources"
 echo '    ../hugo server'
 echo -e "\nTo build the static site to rsync (see this code) elsewhere:"
