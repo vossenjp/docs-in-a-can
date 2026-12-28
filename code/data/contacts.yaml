@@ -1,0 +1,11 @@
+# See also layouts/shortcodes/contact.html
+---
+- id: TBA
+  name: To Be Added
+  email: tba@example.com
+  team: Team TBA
+
+- id: JP
+  name: JP Vossen
+  email: jp@jpsdomain.org
+  team: jpsdomain

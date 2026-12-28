@@ -1,0 +1,6 @@
+<!-- layouts/shortcodes/conf.html--Link to a Confluence page -->
+<!-- conf URL_part slug_part -->
+<!-- The trailing {- "" -} is a hack to trim undesirable white space -->
+{{- $space := .Get 0 | default (printf "MISSING-SPACE-ID") -}}
+{{- $page  := .Get 1 | default (printf "MISSING-PAGE-TITLE") -}}
+<a href="https://example.com/knowledgebase/spaces/{{ $space }}/{{ $page }}">{{ $page }}</a>{{- "" -}}

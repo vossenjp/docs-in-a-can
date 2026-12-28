@@ -1,0 +1,10 @@
+{{- /* JP + CoPilot: 2025-12-18 Thu: Add per-page ToC in a sticky right panel (1 of 5) */ -}}
+<div class="content-with-right-toc">
+  <div class="page-content">
+    {{- /* Keep header if needed */ -}}
+    {{- .Content -}}
+    {{- /* Remove content-footer to avoid duplicate Last Updated */ -}}
+    {{- /* {{ partial "content-footer.html" . }} */ -}}
+  </div>
+  {{- partial "custom-right-toc.html" . -}}
+</div>

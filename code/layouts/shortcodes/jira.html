@@ -1,0 +1,7 @@
+<!-- layouts/shortcodes/jira.html--Link to a Jira ticket -->
+<!-- jira ticket optional_title -->
+<!-- The trailing {- "" -} is a hack to trim undesirable white space -->
+{{- $ticket         := .Get 0 -}}
+{{- $optional_title := .Get 1 -}}
+{{- $title := cond (ne $optional_title "") (printf "%s %s" $ticket $optional_title) $ticket -}}
+<a href="https://example.com/browse/{{ $ticket }}">{{ $title }}</a>{{- "" -}}

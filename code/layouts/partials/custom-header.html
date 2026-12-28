@@ -1,0 +1,9 @@
+{{- /* JP + CoPilot: 2026-02-14 Sat: must explicitly ADD this! */ -}}
+<link rel="stylesheet" href="{{ "css/custom.css" | relURL }}">
+
+{{- /* JP + CoPilot: 2025-12-18 Thu: Add per-page ToC in a sticky right panel  (3 of 5) */ -}}
+{{- /* Inject our stylesheet into <head> on every page */ -}}
+<link rel="stylesheet" href="{{ "css/right-toc.css" | relURL }}">
+
+{{- /* Highlights the ToC item that corresponds to the heading nearest the top */ -}}
+<script defer src='{{ "js/right-toc-scrollspy.js" | relURL }}'></script>

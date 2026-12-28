@@ -1,0 +1,8 @@
+<!-- layouts/shortcodes/include.html--Include the contents of a file into another page -->
+<!-- NOTE: xref path must be relative to the root of the site -->
+<!-- NOTE: Using this instead of https://mcshelby.github.io/hugo-theme-relearn/shortcodes/include/ to avoid having to set renderer.unsafe! -->
+{{- with .Site.GetPage (.Get 0) -}}
+  {{ .RenderShortcodes }}
+{{- else -}}
+  {{ errorf "Unable to find page to include: %s" (.Get 0) }}
+{{- end -}}

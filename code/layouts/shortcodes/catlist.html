@@ -1,0 +1,8 @@
+<!-- layouts/shortcodes/catlist.html--List pages with category -->
+<!-- Esp. for site/dr/data-center.md -->
+<ol>
+  {{ $category := (.Get 0) }}
+  {{ range where .Site.RegularPages "Params.categories" "intersect" (slice $category) }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+  {{ end }}
+</ol>

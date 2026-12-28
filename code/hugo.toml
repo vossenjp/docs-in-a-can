@@ -1,3 +1,199 @@
-baseURL = 'https://example.org/'
+# JP, 2025-06-09 Mon
+baseURL = 'https://docsinacan.jpsdomain.org'
+#languageCode = 'en-us'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = "JP's Docs-in-a-can"
+theme = 'hugo-theme-relearn'
+# See https://mcshelby.github.io/hugo-theme-relearn/configuration/reference/index.html#annotated-configuration-options
+
+# MAYBE
+buildDrafts = true
+
+# Get Git info
+enableGitInfo = true
+
+[module]
+  [[module.mounts]]
+    source = '../site'
+    target = 'content'
+  [module.hugoVersion]
+    min = '0.166.0'
+
+[outputs]
+  home =    ['html', 'print', 'markdown']
+  page =    ['html', 'print', 'markdown']
+  section = ['html', 'print', 'markdown']
+
+# Tweak the ToC headers/levels shown, Relearn default is 2-3, we need more
+# DOESN"T WORK: [params]::tocLevels = "2-6"
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 5
+
+# Needed for Child pages:
+# https://mcshelby.github.io/hugo-theme-relearn/shortcodes/pages/index.html
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      [markup.goldmark.parser.attribute]
+        block = true
+
+# NONE of these work in Relearn Dark Mode!  FIXME: Create bug?
+#[markup]
+#  [markup.highlight]
+    # Code block style.  The default is UGLY and inconsistent: background is
+    # white for generic (```) and black for code (e.g., ```bash).
+    # See https://xyproto.github.io/splash/docs/all.html  << nothing great!
+    #style = "github"    # No background color for code blocks
+    #style = "perldoc"   # Least bad?  But looks old
+    #style = "manni"     # Slight less ugly than perldoc
+    #style = "friendly"   # More contrast than manni = really least bad
+
+# Add menu items at the bottom
+[menu]
+  [[menu.shortcuts]]
+    name = "Main Site"
+    url = "https://www.jpsdomain.org"
+    weight = 900
+  [[menu.shortcuts]]
+    name = 'Categories'
+    pageRef = "/categories"
+    weight = 910
+  [[menu.shortcuts]]
+    name = 'Tags'
+    pageRef = "/tags"
+    weight = 920
+
+[author]
+  name = "JP Vossen"
+
+[frontmatter]
+  lastmod = ["lastmod", ":git", ":fileModTime", "date", "publishDate", ":filename"]
+
+[params]
+  # Hide the authors name and email addresses
+  # Default: false
+  # If the standard content-footer finds author name information, you can
+  # disable the output of this and the according email address by setting this
+  # parameter to `true`.
+  hideAuthorName = true
+  # Since we're using `enableGitInfo = true` the last committer will show as
+  # the author for the entire site.  That's not useful.
+
+  # Hide the authors email addresses
+  # Default: false
+  # If the standard content-footer finds an authors email address, you can
+  # disable the output by setting this parameter to `true`.
+  hideAuthorEmail = true
+
+  # Date format
+  # Default: ':date_medium'
+  # The date format used for the date in the standard content-footer, when
+  # displaying a pages meta information. See https://gohugo.io/functions/time/format/#localization
+  # for possible values.
+  dateFormat = 'Last updated: 2006-01-02'
+
+  # Hide the Home entry.
+  # Default: false
+  # If shown, a Home button will appear below the search bar and the main menu.
+  # It links to your the home page of the current language.
+  disableLandingPageButton = false
+
+  # Shows checkmarks for visited pages of the main menu.
+  # Default: false
+  # This also causes the display of the `Clear History` entry in the lower part
+  # of the menu to remove all checkmarks. The checkmarks will also been removed
+  # if you regenerate your site as the ids are not stable.
+  showVisitedLinks = true
+
+  # The order of main menu submenus.
+  # Default: 'weight'
+  # Submenus can be ordered by 'weight', 'title', 'linktitle', 'modifieddate',
+  # 'expirydate', 'publishdate', 'date', 'length' or 'default' (adhering to
+  # Hugo's default sort order). This can be overridden in the pages frontmatter.
+  ordersectionsby = 'weight'
+
+  # The initial expand state of submenus.
+  # Default: not set
+  # This controls whether submenus will be expanded (true), or collapsed (false)
+  # in the menu. If not set, the first menu level is set to false, all others
+  # levels are set to true. This can be overridden in the page's frontmatter.
+  # If the displayed page has submenus, they will always been displayed expanded
+  # regardless of this option.
+  alwaysopen = true
+
+  # Shows expander for submenus.
+  # Default: false
+  # If set to true, a submenu in the sidebar will be displayed in a collapsible
+  # tree view and a clickable expander is set in front of the entry.
+  # Note that if set to `true` can have a major performance impact on build
+  # for sites with many pages.
+  # This can be overridden in the page's frontmatter.
+  collapsibleMenu = true
+
+  # Hide heading above the shortcuts menu.
+  # Default: false
+  # If a sidebar menu with identifier `shortcuts` is configured (see below),
+  # this is the easy way to remove the heading;
+  # The title for the heading can be overwritten in your i18n files. See Hugo's
+  # documentation how to do this.
+  disableShortcutsTitle = true
+
+  # You can't use variables internally in a hugo.toml file!  So I can either
+  # do it this way, or have to break up then re-write all the editURL instances.
+  # I'm goona do it this WET way.
+  editURL   = 'https://github.com/vossenjp/docs-in-a-can/edit/main/${FilePath}'
+  commitURL = 'https://github.com/vossenjp/docs-in-a-can/commits/main'
+
+  # Used color variants.
+  # Default: 'auto'
+  # This sets one or more color variants, available to your readers to choose
+  # from. You can
+  # - set a single value eg. 'zen-light'
+  # - an array like [ 'neon', 'learn' ]
+  # - an array with options like [ { identifier = 'neon' },{ identifier = 'learn' } ]
+  # The last form allows to set further options for each variant.
+  # The `identifier` is mandatory. You can also set `name` which overrides the
+  # value displayed in the variant selector.
+  # If the array has more than one entry, a variant selector
+  # is shown in the lower part of the menu. The first entry in the array is the
+  # default variant, used for first time visitors.
+  # The theme ships with the following variants: 'relearn-bright',
+  # 'relearn-light', 'relearn-dark', 'zen-light', 'zen-dark', 'neon', 'learn',
+  # 'blue', 'green', 'red'. In addition you can use auto mode variants. See the
+  # docs for a detailed explanation.
+  # You can also define your own variants. See the docs how this works. Also,
+  # the docs provide an interactive theme generator to help you with this task.
+  themeVariant = [
+    { identifier = 'zen-auto',      name = 'Zen Light/Dark', auto = [ 'zen-light', 'zen-dark' ] },
+    { identifier = 'zen-dark'       },
+    { identifier = 'zen-light'      },
+    { identifier = 'relearn-auto',  name = 'Relearn Light/Dark', auto = [ 'relearn-light', 'relearn-dark' ] },
+    { identifier = 'relearn-dark'   },
+    { identifier = 'relearn-light'  },
+    { identifier = 'retro-auto',    name = 'Retro Learn/Neon', auto = [ 'learn', 'neon' ] },
+    { identifier = 'neon'           },
+    { identifier = 'learn'          },
+    { identifier = 'blue'           },
+    { identifier = 'green'          },
+    { identifier = 'red'            }
+  ]
+
+  # JP 2025-12-18 Thu: 8.3.0 (2025-11-27); Hugo 0.141.0 or newer
+  # This would be great, but it fails on some links, including some mailto: (WTH?)
+  # that require auth, fail a TLS check, or are just bogus examples.  It's
+  # probably useful to enable this and do a test build every once in a while
+  # just to check...
+  #urlExternalCheck = true
+
+  # JP, 2025-07-21 Mon: https://mcshelby.github.io/hugo-theme-relearn/authoring/frontmatter/linking/index.html#enabling-link-and-image-link-warnings
+  [params.image]
+    errorlevel = 'warning'
+
+  [params.link]
+    errorlevel = 'warning'
+
+  [params.logo]
+    # NOTE: the file must go in `code/assets/images/` NOT `code/static/images/`
+    # to avoid `WARN  ".../site/_index.md": image '/images/logo.png' is not a resource` errors
+    src = '/images/logo.png'
