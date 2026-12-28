@@ -1,0 +1,26 @@
+# Omit test/temp renders...
+*.svg
+*.pdf
+*.html
+*.xcf
+*.zip
+
+# Except omitting *.html (& .svg) REALLY BREAKS Hugo!  And "Relearn" has PDFs.
+!code/*.html
+!code/**/*.html
+!code/*.pdf
+!code/**/*.pdf
+!code/*.svg
+!code/**/*.svg
+
+# Don't want Hugo binaries!
+/bin/
+/hugo
+
+# Or this other cruft.  Note "public" is the rendered site to serve!
+# This repo omits hugo-theme-relearn/{docs,exampleSite}, but just in case...
+code/.hugo_build.lock
+code/themes/*/exampleSite
+code/themes/*/docs/public*
+code/public
+code/resources
