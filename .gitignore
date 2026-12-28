@@ -14,7 +14,7 @@
 !code/**/*.svg
 
 # Don't want Hugo binaries!
-/bin/
+/bin
 /hugo
 
 # Or this other cruft.  Note "public" is the rendered site to serve!
