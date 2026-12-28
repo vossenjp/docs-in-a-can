@@ -1,0 +1,46 @@
+---
+title: Fiber Switches
+categories:
+- DC-Rebuild-Part3
+tags:
+- Critical
+- Hardware
+- Infrastructure
+- Networking
+- SAN
+- Storage
+---
+## System Information
+
+- **Role:** Networking
+- **Example System Name:**
+- **System Owner:** Team
+- **Primary Contact:** {{< contact "TBA" >}}
+- **Secondary Contact:** {{< contact "TBA" >}}
+- **Last Tested:** See [sign-off](#sign-off)
+- **MTPD:** 24 hours
+- **RTO:** 4 hours
+- **RPO:** 24 hours
+
+
+## System Purpose
+
+FIXME, all to be added...
+
+
+## Post-Recovery Actions
+
+1. Document any issues encountered during recovery
+2. Update these recovery procedures based on lessons learned
+3. Review backup coverage and frequency
+4. Verify monitoring alerts are properly configured
+5. Update system inventory documentation
+6. Consider improvements to high availability options
+
+
+## Sign-off
+
+|               | Date | Person | Notes |
+| ------------- | ---- | ------ | ----- |
+| Last reviewed |      |        |       |
+| Last tested   |      |        |       |
