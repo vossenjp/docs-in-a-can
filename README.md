@@ -91,3 +91,24 @@ This is the Hugo static site generator and _hugo-theme-relearn_ source and theme
 **This is the meat of the site!**  You create Markdown pages with a bit of "frontmatter," in a directory tree, and Hugo and Relearn turn that into a standalone static website.
 
 That's what this demo is about, so give it a try using the simple instructions above!
+
+## Copyright and Licensing
+
+Unless otherwise noted, the original documentation, text, and other creative contributions in this portfolio are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+
+You are free to:
+- Share and redistribute this material in any medium or format.
+- Adapt, remix, and build upon this material.
+- Use this material for commercial purposes.
+
+Under the following conditions:
+- **Attribution:** You must give appropriate credit, provide a link to the license, and indicate whether changes were made.
+- **ShareAlike:** If you remix, transform, or build upon licensed material, you must distribute your contributions under the same or a compatible license.
+
+### Third-party material
+
+Certain sections contain third-party material reproduced or adapted under their respective licenses. These sections retain their original licensing terms and are identified individually with their respective sources and license information.
+
+Material adapted from copyrighted publications is not included in the portfolio-wide license unless explicitly stated otherwise.
+
+For more information, see the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).

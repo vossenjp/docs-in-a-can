@@ -4,7 +4,7 @@ title: Sample Project Kickoff, real title goes here
 
 ## Credit
 
-Adapted from <https://www.amazon.com/Agile-Samurai-Software-Pragmatic-Programmers/dp/1934356581>.
+Adapted from chapter 3 of _[The Agile Samurai](https://learning.oreilly.com/library/view/the-agile-samurai/9781680500066/)_ book, by Jonathan Rasmusson.
 
 ## Project Kickoff Checklist
 

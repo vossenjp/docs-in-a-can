@@ -7,6 +7,8 @@ title: Sample Project Decision
 2026-02-12: <https://anarc.at/blog/2026-02-12-recording-decisions/>
 - Because: _...a crucial part of the process (ADR-102) is to decouple the act of making and recording decisions from communicating about the decision. Those are two radically different problems to solve. We have found that a single document can't serve both purposes._
 
+License: [Creative Commons Attribution-ShareAlike 4.0 International Public License](https://anarc.at/meta/license/)
+
 ## Decision
 
 - **Title/Name**: of decision

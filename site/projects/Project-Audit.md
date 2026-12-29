@@ -6,6 +6,7 @@ title: Sample Project Audit
 
 From: <https://bluesock.org/~willkg/blog/dev/auditing_projects.html>
 * Tuesday January 7, 2020, Will Kahn-Greene
+* License: CC BY-SA 3.0
 
 ### High-Level
 1. What is it?

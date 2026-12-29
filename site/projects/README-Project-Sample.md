@@ -4,7 +4,9 @@ title: Sample Project Readme, real title goes here
 
 ## Credit
 
-Source: https://gitlab.torproject.org/tpo/tpa/wiki-replica/-/raw/master/service/template.md?ref_type=heads
+Source: https://gitlab.torproject.org/tpo/tpa/wiki-replica/-/raw/master/service/template.md?ref_type=heads, note when tested this link worked, but the repo itself was blocked due to too much crawler load.
+
+License: [Creative Commons Attribution 4.0 International](https://gitlab.torproject.org/tpo/tpa/wiki-replica/-/blob/master/LICENSE)
 
 <!-- note: this template was designed based on multiple sources: -->
 <!-- https://diataxis.fr/ -->
