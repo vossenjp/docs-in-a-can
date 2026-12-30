@@ -16,6 +16,8 @@ License: [Creative Commons Attribution 4.0 International](https://gitlab.torproj
 
 ## Introduction
 
+See the [Markdown](?format=markdown) code for this page for the Tor project's comments on fleshing this out.
+
 <!-- include a simple overview of the service here -->
 
 ## Tutorial

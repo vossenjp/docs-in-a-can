@@ -5,7 +5,7 @@ title: Sample Mermaid Diagrams
 
 Sample [Mermaid](https://github.com/mermaid-js/mermaid) diagrams.  Sadly, [Graphviz](http://graphviz.org/) is not supported out-of-the-box, and so far I haven't gotten around to adding that.
 
-To see the Mermaid code, hit the "Show Markdown" button at the top of the page.  Also, you can't name the directory `mermaid` or `Mermaid`, ask me how I know that.
+To see the Mermaid code, see the [Markdown](?format=markdown) code for this page.  Also, you can't name the directory `mermaid` or `Mermaid`, ask me how I know that.
 
 ### Flowcharts
 
