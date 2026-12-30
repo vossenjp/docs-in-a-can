@@ -9,17 +9,17 @@ Recovering or building a data center is very involved...  FIXME: More to be adde
 
 ## Part 1: Physical Location
 
-FIXME: To be added
+FIXME: Details/content to be added
 
 
 ## Part 2: Racks and Power
 
-FIXME: To be added
+FIXME: Details/content to be added
 
 
 ## Part 3: Internet connection and Networking Kit
 
-FIXME: To be added
+FIXME: More details/content to be added
 
 {{< catlist "DC-Rebuild-Part3" >}}
 
@@ -32,7 +32,6 @@ graph LR;
   Storage --> ESXi
   ESXi --> vCenter
 ```
-
 
 Build the SAN and ESXi Hypervisor Servers:
 
@@ -69,4 +68,4 @@ Build tenant VMs:
 
 ## Part 9: More?
 
-FIXME: To be added?
+FIXME: Details/content to be added, if needed?
