@@ -180,11 +180,17 @@ enableGitInfo = true
   ]
 
   # JP 2025-12-18 Thu: 8.3.0 (2025-11-27); Hugo 0.141.0 or newer
-  # This would be great, but it fails on some links, including some mailto: (WTH?)
-  # that require auth, fail a TLS check, or are just bogus examples.  It's
-  # probably useful to enable this and do a test build every once in a while
-  # just to check...
-  #urlExternalCheck = true
+  urlExternalCheck = true
+  urlIgnoreCheck = [
+    # Local development server
+    '^http://localhost:1313/',
+
+    # Docs examples!
+    '^https://www\.example\.com/',
+    # Known false positives / automated-request restrictions = get "forbidden"
+    '^https://learning\.oreilly\.com/library/view/the-agile-samurai/',
+    '^https://gitlab\.torproject\.org/tpo/tpa/wiki-replica/',
+  ]
 
   # JP, 2025-07-21 Mon: https://mcshelby.github.io/hugo-theme-relearn/authoring/frontmatter/linking/index.html#enabling-link-and-image-link-warnings
   [params.image]
