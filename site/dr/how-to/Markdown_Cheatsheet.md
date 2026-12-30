@@ -9,6 +9,9 @@ John Gruber, co-creator of the Markdown markup language, says _Markdown is a tex
 
 See <https://mcshelby.github.io/hugo-theme-relearn/authoring/markdown/index.html> for all of the details.
 
+This is similar to my smaller {{< xref "/readmes/Readme_Cheatsheet.md" >}}, but written at a different time for a different audience.  I should arguably try to merge them.
+
+
 ## Headings
 
 Don't use "Header 1" (`#`), that's reserved for the site or page title and is handled by Hugo, using the theme and the `title:` frontmatter.
