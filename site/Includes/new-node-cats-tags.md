@@ -1,3 +1,5 @@
+The following two sections are actually _included_ from `_Includes/new-node-cats-tags.md` in the [landing](/#creating-a-new-node-page) and [DR](dr/#creating-a-new-node-page) pages.
+
 ### Creating a new "node" page
 
 To create a new "node" page for a new Linux role/VM:

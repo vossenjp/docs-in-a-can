@@ -85,6 +85,4 @@ There is a similar discussion in the [DR page](dr/#linking), which I wrote at a 
 | jira    | `{{</* jira "PREFIX-12345" "Optional Text" */>}}` | Link to a Jira ticket                                                     |
 | xref    | `{{</* xref "File name" */>}}`                    | Cross-reference to the basename of a different page                       |
 
-The following two sections are actually _included_ from `Includes/new-node-cats-tags.md` below and in [the DR page](dr/#creating-a-new-node-page).
-
 {{% include "Includes/new-node-cats-tags.md" %}}
