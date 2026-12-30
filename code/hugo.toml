@@ -142,8 +142,8 @@ enableGitInfo = true
   # You can't use variables internally in a hugo.toml file!  So I can either
   # do it this way, or have to break up then re-write all the editURL instances.
   # I'm goona do it this WET way.
-  editURL   = 'https://github.com/vossenjp/docs-in-a-can/edit/main/${FilePath}'
-  commitURL = 'https://github.com/vossenjp/docs-in-a-can/commits/main'
+  editURL   = 'https://github.com/vossenjp/docs-in-a-can/edit/main/site/${FilePath}'
+  commitURL = 'https://github.com/vossenjp/docs-in-a-can/commit/'
 
   # Used color variants.
   # Default: 'auto'
