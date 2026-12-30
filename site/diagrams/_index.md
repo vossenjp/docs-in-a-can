@@ -83,7 +83,7 @@ flowchart TD
     Wait10["Write down error, \n wait 10 minutes, \n then hit reset button"]
     Fixed3{"Did that fix it?"}
     Hot_Water["Use hot water"]
-    Finished(("Finished. \n Tell Dad"))
+    Finished(("Finished."))
 
     Start           --> Error
     Error      -- N --> Finished
