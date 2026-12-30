@@ -29,12 +29,15 @@ As I discussed in the {{< xref "_index.md" >}} landing page, I have hard-coded t
 1. `cd hugo-theme-relearn`
 1. `git tag | tail` and decide what tag/version to use.
 1. `git checkout <tag>` as needed.
+1. `git status` to sanity check, you might need:
+    1. `git checkout -f <tag>` and note the `-f` to force, and/or...
+    1. `git clean -fdn` to test a forced recursive cleanup, and then the `-n` if it looks good.
 1. `cd ../docs-in-a-can`, adjust the path as needed.
 1. `git pull` as needed.
 1. Make sure you're in the right place and `rm -rf code/themes/hugo-theme-relearn/*`
 1. `cp -a ../hugo-theme-relearn/{README.md,archetypes,assets,content,i18n,layouts} code/themes/hugo-theme-relearn`
     1. You can also `meld ../hugo-theme-relearn code/themes/hugo-theme-relearn` but there will be a lot of noise for things I've deliberately omitted, see also the [`.gitignore`](#gitignore) discussion below.
-1. `git st` and sanity check, `git diff` as needed to understand what changed.
+1. `git status` and sanity check, `git diff` as needed to understand what changed.
 1. `../hugo sever` and see what broke, then fix it.
     1. You may want an intermediate commit for the "pristine" update, then fixes needed.
 1. Open <http://localhost:1313/>
