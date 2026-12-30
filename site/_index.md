@@ -81,7 +81,7 @@ There is a similar discussion in the [DR page](dr/#linking), which I wrote at a 
 | catlist | `{{</* catlist "Category-name" */>}}`             | List pages in a given category, for example in a data center rebuild page |
 | conf    | `{{</* conf "ABC/pages/123456789" "Text" */>}}`   | Link to a Confluence page                                                 |
 | contact | `{{</* contact "JP" */>}}`                        | "Mailto" link to a contact in the `code/data/contacts.yaml` file          |
-| include | `{{%/* include "File name" */%}}`                 | Include the file (snippet), **note** `%` instead of `>`!                  |
+| include | `{{%/* include "Includes/File name" */%}}`        | Include the file (snippet), **note** `%` instead of `>`!                  |
 | jira    | `{{</* jira "PREFIX-12345" "Optional Text" */>}}` | Link to a Jira ticket                                                     |
 | xref    | `{{</* xref "File name" */>}}`                    | Cross-reference to the basename of a different page                       |
 
