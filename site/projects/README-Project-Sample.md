@@ -116,13 +116,6 @@ See the [Markdown](?format=markdown) code for this page for the Tor project's co
 <!-- issue tracker. consider creating a new Label to regroup the -->
 <!-- issues if using the general tracker. see also TPA-RFC-19. -->
 
-There is no issue tracker specifically for this project, [File][] or
-[search][] for issues in the [team issue tracker][search] with the
-label ~Foo.
-
- [File]: https://gitlab.torproject.org/tpo/tpa/team/-/issues/new
- [search]: https://gitlab.torproject.org/tpo/tpa/team/-/issues?label_name%5B%5D=Foo
-
 ### Maintainer
 
 <!-- document who deployed and operates this service, the team and -->

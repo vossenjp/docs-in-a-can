@@ -68,8 +68,8 @@ FIXME, all to be added...
 ## Other References
 These may be of interest or provide additional details.
 
-- [Identify your product or search support](https://www.vendor.com/support/home/en-us) FIXME
-- [VMware login](https://my.vmware.com/) FIXME
+- [Identify your product or search support](https://support.broadcom.com/)
+- [VMware login](https://access.broadcom.com)
 
 
 ## Sign-off
