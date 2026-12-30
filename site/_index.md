@@ -74,7 +74,7 @@ Markdown is great, but it is lacking a few features required for documentation s
 
 As an example, this _site_ "readme" (Hugo) and the _repo_ (Github Markdown) share some common sections, but since there is not a common way to do an include, I have duplicated text.  You can avoid that internal to this site using the `include` below.
 
-There is a similar discussion in the [DR page](dr/#linking), which I wrote at a different time for a different purpose and audience.  Arguably I should merge these, but I haven't needed to spend that time yet.
+There is a similar discussion in the [Disaster Recovery page](dr/#linking), which I wrote at a different time for a different purpose and audience.  Arguably I should merge these, but I haven't needed to spend that time yet.
 
 | Name    | Usage                                             | Description                                                               |
 |------   |-------                                            |-------------                                                              |
