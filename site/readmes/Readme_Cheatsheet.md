@@ -1,8 +1,8 @@
 ---
-title: README Sample, real title goes here
+title: README Cheatsheet
 ---
 
-My sample README.md.
+This is similar to my larger {{< xref "/dr/how-to/Markdown_Cheatsheet.md" >}}, but written at a different time for a different audience.  I should arguably try to merge them.
 
 
 ## Header 2
@@ -88,68 +88,8 @@ Code and projects:
 * <https://www.markdownguide.org/cheat-sheet/>
     * <https://www.markdownguide.org/basic-syntax/>
 * [Github Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-* [title](https://www.example.com)
-* [Other Page](README-Sample.md)
+* [Link to example.com](https://www.example.com)
+* [Other Page](README-Outline.md)
 * Link to heading bookmark/anchor: [Including pictures or images](#including-pictures-or-images)
 
 [^1]: Footnote text.  Not in Pandoc.
-
----
-
-# Ideas: Name
-
-## Introduction
-
-## About
-
-## Summary
-
-## Details
-
-## Description
-
-### Features
-
-## Usage
-
-### Examples
-
-## Process
-
-## Tools
-
-## Documentation
-
-## Notes
-
-## Getting Started
-
-### Dependencies
-
-### Prerequisites
-
-### Installation
-
-## Files and Directories
-
-### Input
-
-### Output
-
-## Design Principals
-
-## Help
-
-### Examples
-
-## Troubleshooting
-
-## Roadmap
-
-## Version History
-
-## See also
-
-## To Do
-
-## Next Steps
