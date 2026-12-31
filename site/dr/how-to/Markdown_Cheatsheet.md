@@ -1,6 +1,7 @@
 ---
 title: Markdown Cheatsheet
 tags:
+- HowTos
 - Markdown
 ---
 ## Introduction

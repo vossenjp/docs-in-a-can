@@ -1,5 +1,9 @@
 ---
 title: README Sample, real title goes here
+tags:
+- Outline
+- Skeleton
+- Readme
 ---
 ## Introduction
 

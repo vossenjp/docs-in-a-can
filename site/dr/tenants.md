@@ -1,6 +1,9 @@
 ---
 title: Data Center Tenants
 weight: 10
+tags:
+- Infrastructure
+- Tenant
 ---
 ## Introduction
 

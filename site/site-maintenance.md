@@ -1,5 +1,13 @@
 ---
 title: Site Maintenance
+tags:
+- Development
+- HowTos
+- Hugo
+- Maintenance
+- Relearn
+- Theme
+- Updates
 ---
 ## Introduction
 

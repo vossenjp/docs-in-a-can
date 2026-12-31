@@ -1,5 +1,8 @@
 ---
 title: Sample Mermaid Diagrams
+tags:
+- Diagrams
+- Mermaid
 ---
 ## Introduction
 

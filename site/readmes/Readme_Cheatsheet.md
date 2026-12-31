@@ -1,5 +1,8 @@
 ---
 title: README Cheatsheet
+tags:
+- Cheatsheet
+- Readme
 ---
 
 This is similar to my larger {{< xref "/dr/how-to/Markdown_Cheatsheet.md" >}}, but written at a different time for a different audience.  I should arguably try to merge them.

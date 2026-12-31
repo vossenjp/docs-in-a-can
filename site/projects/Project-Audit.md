@@ -1,5 +1,9 @@
 ---
 title: Sample Project Audit
+tags:
+- Audit
+- Checklist
+- Project
 ---
 
 ## Credit

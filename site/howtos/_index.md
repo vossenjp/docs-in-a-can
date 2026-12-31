@@ -1,5 +1,7 @@
 ---
 title: Sample How-to documents
+tags:
+- HowTos
 ---
 ## Introduction
 

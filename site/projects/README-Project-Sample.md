@@ -1,5 +1,10 @@
 ---
 title: Sample Project Readme, real title goes here
+tags:
+- Outline
+- Tor
+- Skeleton
+- Project
 ---
 
 ## Credit

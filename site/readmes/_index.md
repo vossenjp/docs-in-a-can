@@ -1,5 +1,7 @@
 ---
 title: Sample Readme documents
+tags:
+- Readme
 ---
 ## Introduction
 

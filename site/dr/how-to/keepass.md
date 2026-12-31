@@ -2,6 +2,7 @@
 title: KeePass
 tags:
 - KeePass
+- HowTos
 - Obsolete
 - Passwords
 ---

@@ -1,5 +1,9 @@
 ---
 title: Sample Project Decision
+tags:
+- Checklist
+- Decision
+- Project
 ---
 
 ## Credit

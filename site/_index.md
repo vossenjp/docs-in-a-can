@@ -1,5 +1,10 @@
 ---
 title: JP's Docs-in-a-can
+tags:
+- Demo
+- Landing
+- Showcase
+- Top
 ---
 ## Introduction
 

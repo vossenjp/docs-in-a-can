@@ -1,5 +1,9 @@
 ---
 title: Sample Project Kickoff, real title goes here
+tags:
+- Checklist
+- Kickoff
+- Project
 ---
 
 ## Credit

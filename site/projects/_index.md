@@ -1,5 +1,7 @@
 ---
 title: Sample Project documents
+tags:
+- Project
 ---
 ## Introduction
 

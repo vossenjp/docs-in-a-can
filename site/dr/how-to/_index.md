@@ -1,6 +1,8 @@
 ---
 title: DR How-Tos
 weight: 90
+tags:
+- HowTos
 ---
 ## Introduction
 

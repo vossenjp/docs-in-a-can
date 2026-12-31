@@ -1,6 +1,10 @@
 ---
 title: Subject Matter Experts
 weight: 30
+tags:
+- Leads
+- Patching
+- SME
 ---
 ## Introduction
 

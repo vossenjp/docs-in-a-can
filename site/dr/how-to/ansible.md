@@ -2,6 +2,8 @@
 title: Ansible
 tags:
 - Ansible
+- Incomplete
+- HowTos
 ---
 ## Process
 

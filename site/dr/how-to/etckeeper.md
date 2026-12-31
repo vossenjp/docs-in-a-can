@@ -4,6 +4,7 @@ tags:
 - Backup
 - Etckeeper
 - Git
+- HowTos
 ---
 ## Description
 

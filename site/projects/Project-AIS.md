@@ -1,5 +1,9 @@
 ---
 title: Sample Project Accept into Service
+tags:
+- AIS
+- Checklist
+- Project
 ---
 
 ## Quick and Dirty AIS Checklist
