@@ -63,7 +63,7 @@ enableGitInfo = true
 # Add menu items at the bottom
 [menu]
   [[menu.shortcuts]]
-    name = "Main Site"
+    name = "Author's Site"
     url = "https://www.jpsdomain.org"
     weight = 900
   [[menu.shortcuts]]
