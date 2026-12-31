@@ -1,3 +1,11 @@
+{{- /* Copyright (simple, inline)  */ -}}
+{{- $start := site.Params.copyrightStart | default "1995" -}}
+{{- $year  := now | time.Format "2006" -}}
+{{- $owner := site.Params.copyrightOwner | default site.Title -}}
+{{- $range := cond (eq $start $year) $year (printf "%s–%s" $start $year) -}}
+&copy; {{ $range }} {{ $owner }} &nbsp;|&nbsp;
+
+{{- /* Author and Git commit/file change date */ -}}
 {{- $LastModifierDisplayName := "" }}
 {{- $LastModifierEmail := "" }}
 {{- $Date := "" }}

@@ -82,6 +82,10 @@ enableGitInfo = true
   lastmod = ["lastmod", ":git", ":fileModTime", "date", "publishDate", ":filename"]
 
 [params]
+  # See layouts/partials/footer.html
+  copyrightStart = "2026"
+  copyrightOwner = "JP Vossen. License: CC BY-SA 4.0"
+
   # Hide the authors name and email addresses
   # Default: false
   # If the standard content-footer finds author name information, you can
