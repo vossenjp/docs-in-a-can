@@ -53,7 +53,7 @@ I said two steps above, but that's the high-level view. Here's what it actually 
 1. `cd docs-in-a-can`
 1. `./mk-site.sh`
 1. `cd code`
-1. `../hugo server`
+1. `rm -rf public resources ; ../hugo server`
 1. Open <http://localhost:1313/>
 
 Use on Windows is possible, but my current code assumes a Linux/Bash environment.  It might work with Git Bash or WSL2, and a PowerShell or even `.bat` version of `mk-site` is probably possible too.  Or you could skip the script and just get Hugo working on Windows manually, just to play around.

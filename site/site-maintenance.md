@@ -18,7 +18,8 @@ This is best to do in a sacrificial clean repo.
 1. `rm hugo`
 1. `./mk-site.sh`
 1. `cd code`
-1. `../hugo server` and see what broke, then fix it.
+1. `rm -rf public resources ; ../hugo server` and see what broke, then fix it.
+    1. Note the `rm -rf public resources` solves a _lot_ of odd hangs or errors after significant changes.  It never hurts, the entire idea of Hugo is to re-create those things at run-time, and it often helps.  There is also `../hugo server --gc` for garbage collection, but while the `rm` is far more brute-force, it also seems to work better.
 1. Open <http://localhost:1313/>
 
 ## Maintaining the Theme

@@ -65,8 +65,7 @@ If we need to recover this site because a hosting site is down, all you need is 
 1. `cd docs-in-a-can`
 1. `./mk-site.sh`  # Will install Hugo for Linux
 1. `cd code`
-1. `../hugo server` and read the screen
-	1. If things are wonky, try `rm -rf public resources ; ../hugo server`
+1. `rm -rf public resources ; ../hugo server` and read the screen
 
 
 ## Creating this site

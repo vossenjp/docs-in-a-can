@@ -61,10 +61,10 @@ fi
 # Actually do something here?
 echo -e "\nTo run the dev server:"
 echo "    cd $HUGO_CODE_DIR"
-echo "    # If wonky, first run: rm -rf public resources"
-echo '    ../hugo server'
+echo '    rm -rf public resources ; ../hugo server'
 echo -e "\nTo build the static site to rsync (see this code) elsewhere:"
-echo '    ../hugo --gc'
+echo '    rm -rf public resources ; ../hugo --gc'
+echo -e "\nThe 'rm' prevents occasional hangs or odd false-positive errors after big changes."
 
 # Build logging/debugging SUCKS!  This is the least bad thing I could find:
 # rm -rf public resources ; ../hugo --logLevel debug --printPathWarnings --printUnusedTemplates --templateMetrics
