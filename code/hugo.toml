@@ -37,6 +37,17 @@ enableGitInfo = true
     [markup.goldmark.parser]
       [markup.goldmark.parser.attribute]
         block = true
+        title = true
+    # Required for bCb 1^st^ & 2^nd^
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.extras]
+        [markup.goldmark.extensions.extras.superscript]
+          enable = true
+        # This conflicts with Github Markdown strikethrough
+        #[markup.goldmark.extensions.extras.subscript]
+        #  enable = true
+        #  ^^^^ needs vvvv:
+    # strikethrough = false
 
 # NONE of these work in Relearn Dark Mode!  FIXME: Create bug?
 #[markup]
