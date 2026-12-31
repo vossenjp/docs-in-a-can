@@ -14,6 +14,7 @@ SITE_DIR='site'
 #HUGO_VERSION='0.154.5'  # 2026-01-11, note 0.153.0 on 2025-12-19 was a BIG change
 #HUGO_VERSION='0.173.0'  # 2026-12-22
 HUGO_VERSION='0.173.2'   # 2026-12-27
+#HUGO_VERSION='0.174.0'  # 2026-12-31; lots of changes, wait for 174.1+
 HUGO_LONG="hugo_extended_${HUGO_VERSION}_Linux-64bit"
 HUGO_TARBALL="$HUGO_LONG.tar.gz"
 HUGO_URL="https://github.com/gohugoio/hugo/releases/download/v$HUGO_VERSION/$HUGO_TARBALL"
