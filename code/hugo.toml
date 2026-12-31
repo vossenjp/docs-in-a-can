@@ -84,7 +84,7 @@ enableGitInfo = true
 [params]
   # See layouts/partials/footer.html
   copyrightStart = "2026"
-  copyrightOwner = "JP Vossen. License: CC BY-SA 4.0"
+  copyrightOwner = "JP Vossen. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
 
   # Hide the authors name and email addresses
   # Default: false
